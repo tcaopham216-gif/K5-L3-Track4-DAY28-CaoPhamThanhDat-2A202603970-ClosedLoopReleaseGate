@@ -1,0 +1,40 @@
+{
+  "v1_success_rate": 0.883333,
+  "v1_wilson_95": [
+    0.77821,
+    0.942324
+  ],
+  "v2_monolith_success_rate": 0.55,
+  "v2_monolith_wilson_95": [
+    0.424917,
+    0.669065
+  ],
+  "v2_patched_success_rate": 0.983333,
+  "v2_patched_wilson_95": [
+    0.911447,
+    0.997052
+  ],
+  "v2_patched_cluster_bootstrap_95": [
+    0.95,
+    1.0
+  ],
+  "paired_v1_vs_v2_patched": {
+    "n_pairs": 60,
+    "both_pass": 52,
+    "v1_only": 1,
+    "v2_only": 7,
+    "both_fail": 0,
+    "discordant_pairs": 8,
+    "net_gain_rate": 0.1
+  },
+  "zero_crash_30_runs_pmax_95": 0.095034,
+  "oracle_substitution": {
+    "gains": {
+      "perception": 0.333333,
+      "planner": 0.1,
+      "delay": -0.05
+    },
+    "top_bottleneck": "perception",
+    "top_gain": 0.333333
+  }
+}
